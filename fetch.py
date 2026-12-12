@@ -88,7 +88,9 @@ def japan():
     h = next(i for i in range(20) if df.iloc[i].astype(str).str.contains("成分名").any())
     df.columns = [str(c).replace("\n", "") for c in df.iloc[h]]
     df = df.iloc[h + 1:]
-    c_ing, c_spec, c_price, c_name = oc.col(df, "成分名"), oc.col(df, "規格"), oc.col(df, "薬価"), oc.col(df, "品名")
+    c_ing, c_spec, c_name = oc.col(df, "成分名"), next(c for c in df.columns if c.strip() == "規格"), oc.col(df, "品名")
+    c_price = next((c for c in df.columns if c.strip() == "薬価"), None)
+    oc.check(c_price, "薬価の列が見つかりません: %s" % list(df.columns))
     out = {}
     for _, r in df.iterrows():
         spec = unicodedata.normalize("NFKC", r[c_spec]).replace(" ", "")
