@@ -13,7 +13,10 @@
  ],
  "langs": [
   "ja",
-  "en"
+  "en",
+  "zh",
+  "ko",
+  "es"
  ],
  "search": {
   "placeholder": "成分名で検索",
@@ -28,5 +31,14 @@
    "成分名の照合には誤りが残る可能性があります。"
   ]
  },
- "contact": "arai-sarai-data@proton.me"
+ "contact": "arai-sarai-data@proton.me",
+ "title_zh": "同一种药，各国价格",
+ "tagline_zh": "同一成分、同一剂量的药，在不同国家价格可相差数倍。按每片比较官方价格。",
+ "short_zh": "同一种药，各国价格",
+ "title_ko": "같은 약, 나라별 가격",
+ "tagline_ko": "같은 성분・같은 용량의 약이 나라마다 몇 배나 다른 가격. 1정당 공식 가격 비교.",
+ "short_ko": "같은 약, 나라별 가격",
+ "title_es": "Mismo medicamento, distinto precio",
+ "tagline_es": "El mismo principio activo y dosis puede costar varias veces más en un país que en otro. Precios oficiales por comprimido.",
+ "short_es": "Mismo medicamento, distinto precio"
 }
