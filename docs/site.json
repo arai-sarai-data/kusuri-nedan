@@ -1,0 +1,32 @@
+{
+ "repo": "arai-sarai-data/kusuri-nedan",
+ "title": "同じ薬、国別の値段",
+ "title_en": "Same Drug, Different Price",
+ "short": "同じ薬、国別の値段",
+ "short_en": "Same Drug, Different Price",
+ "tagline": "同じ成分・同じ量の薬が、国によって何倍もの値段になる。公定価格を1錠あたりで比べました。",
+ "tagline_en": "The same active ingredient at the same strength can cost many times more in one country than another. Official prices per tablet.",
+ "color": "#d9480f",
+ "hashtags": [
+  "薬価",
+  "医療費"
+ ],
+ "langs": [
+  "ja",
+  "en"
+ ],
+ "search": {
+  "placeholder": "成分名で検索",
+  "placeholder_en": "Search"
+ },
+ "about": {
+  "what": "日本の薬価基準、英国のNHS Drug Tariff、米国のNADAC（薬局の仕入れ価格の全国平均）を、有効成分と1錠あたりの含量でつなぎます。",
+  "method": "1錠（1カプセル）あたりの価格を、為替レート（直近250営業日の平均）で円に換算して比べます。同じ国の中で複数の製品がある場合は最も安いものを使います。",
+  "notes": [
+   "国によって価格の意味が違います（公定価格、仕入れ価格など）。",
+   "保険でカバーされる自己負担額ではありません。",
+   "成分名の照合には誤りが残る可能性があります。"
+  ]
+ },
+ "contact": "arai-sarai-data@proton.me"
+}
